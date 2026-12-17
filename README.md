@@ -125,6 +125,8 @@ bash validate.sh
 
 [dm=1300 和 dm=1600 的训练代码、结果和 checkpoint](experiments/len31/)
 
+2026-12-17：[dm1600 第 2460 轮 checkpoint 与完整结果](experiments/len31/dm1600/results/hold-epoch2460/)已归档，逐轮准确率和训练 loss 覆盖 epoch 0–2463。第 2460 轮 Canonical 89.66%、Noncanonical 29.59%，整体测试按 1:2 加权为 49.6133%。[下载 checkpoint 和全部结果包](https://github.com/qt336/multi-reasoning/releases/tag/dm1600-len31-hold-epoch2460)。
+
 2026-11-12：[650 万条 dm1300 的最终停止记录](experiments/len31/dm1300/)已更新至 epoch 1928，提供 epoch 1925 checkpoint 和完整准确率曲线。
 
 ## 长度 29 的四层四步推理实验

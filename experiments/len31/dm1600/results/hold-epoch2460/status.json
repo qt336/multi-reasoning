@@ -1,0 +1,19 @@
+{
+  "state": "stopped",
+  "epochs": 2800,
+  "epoch": 2463,
+  "train_loss": 0.0053645973557692305,
+  "learning_rate": 5.079334700599354e-05,
+  "elapsed_hours": 1122.116866842707,
+  "train_correct": 9978,
+  "train_n": 10000,
+  "train_accuracy": 0.9978,
+  "updated_at": "2026-12-17T08:46:50.809230+08:00",
+  "seconds_per_epoch": 1205.86359000206,
+  "examples_per_second": 5390.3277711690325,
+  "accuracy_scope": "fixed training sample; paired canonical/noncanonical held-out test",
+  "stop_reason": "user_requested",
+  "stopped_at": "2026-12-17T08:46:50.809113+08:00",
+  "checkpoint_epoch": 2460,
+  "checkpoint_backup": "/data/linpengxiao/chain_4step_3layer_dm1600_len31_resume355_4gpu_20261110/paused_20261217_0845/checkpoint.pt"
+}

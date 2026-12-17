@@ -1,0 +1,92 @@
+[
+  {
+    "original_path": "diagnostics/attention_update_20261211_1303/probe.log",
+    "gzip_path": "logs/diagnostics/attention_update_20261211_1303/probe.log.gz",
+    "uncompressed_bytes": 5336,
+    "uncompressed_sha256": "ea4b77b7f9240807ad30c0bd39d02ba7c7d999de091c77ed6ce5a87b3810d3e4"
+  },
+  {
+    "original_path": "diagnostics/test_loss_20261205/worker.log",
+    "gzip_path": "logs/diagnostics/test_loss_20261205/worker.log.gz",
+    "uncompressed_bytes": 180181,
+    "uncompressed_sha256": "4761eb98c0152a77f54e912ac027f620e7b90ed3652509bd951f5401e83a4128"
+  },
+  {
+    "original_path": "initial_phase/train.log",
+    "gzip_path": "logs/initial_phase/train.log.gz",
+    "uncompressed_bytes": 1830912,
+    "uncompressed_sha256": "79faefb6894d63d7c003ddbfad93a67cc733a8c3eac030fbb58165467b54540d"
+  },
+  {
+    "original_path": "restarts/extend2200_20261209/attempt_1796782998634917277.log",
+    "gzip_path": "logs/restarts/extend2200_20261209/attempt_1796782998634917277.log.gz",
+    "uncompressed_bytes": 1077326,
+    "uncompressed_sha256": "3979b34b23a4db2d82f39b82c9c674a3b8df83c64243d84654b2c97ed273ce6e"
+  },
+  {
+    "original_path": "restarts/extend2200_20261209/transition.log",
+    "gzip_path": "logs/restarts/extend2200_20261209/transition.log.gz",
+    "uncompressed_bytes": 1189,
+    "uncompressed_sha256": "d49a3d53563e005be038308b9fcd6b4e392f0ddbe9bf0db7a6ebde908cf1b33c"
+  },
+  {
+    "original_path": "restarts/extend2400_20261213_142043/train.log",
+    "gzip_path": "logs/restarts/extend2400_20261213_142043/train.log.gz",
+    "uncompressed_bytes": 687870,
+    "uncompressed_sha256": "fa93870b2d9d9a76e93c2dbc94c6f38bee9d90a2e93a47863d90bfca856abd19"
+  },
+  {
+    "original_path": "restarts/extend2800_20261215_1200/attempt_1797307728513026309.log",
+    "gzip_path": "logs/restarts/extend2800_20261215_1200/attempt_1797307728513026309.log.gz",
+    "uncompressed_bytes": 701852,
+    "uncompressed_sha256": "a78cf41fa69a28abfd94d977c1c8bf22a8ac3e8be958c1fe758c2a6a7e03ce9f"
+  },
+  {
+    "original_path": "restarts/extend2800_20261215_1200/transition.log",
+    "gzip_path": "logs/restarts/extend2800_20261215_1200/transition.log.gz",
+    "uncompressed_bytes": 1211,
+    "uncompressed_sha256": "bea25a879bc9208ce41739946fa526c98df143e904a6e2571821496edc9151c0"
+  },
+  {
+    "original_path": "restarts/resume1485_20261202/launch.log",
+    "gzip_path": "logs/restarts/resume1485_20261202/launch.log.gz",
+    "uncompressed_bytes": 2087213,
+    "uncompressed_sha256": "d0b0687a3bb8b6c20008ace4a8d424e56dc2e5145ac667375d4456ca7fd45c87"
+  },
+  {
+    "original_path": "restarts/resume1880_after_reboot_20261207/attempt_1796643944357916445.log",
+    "gzip_path": "logs/restarts/resume1880_after_reboot_20261207/attempt_1796643944357916445.log.gz",
+    "uncompressed_bytes": 607285,
+    "uncompressed_sha256": "01b924095c29dc20f2f6226878b4fadf40cb291f64c87250a9456350677cdf0e"
+  },
+  {
+    "original_path": "restarts/resume1880_after_reboot_20261207/queue.log",
+    "gzip_path": "logs/restarts/resume1880_after_reboot_20261207/queue.log.gz",
+    "uncompressed_bytes": 1687,
+    "uncompressed_sha256": "fd25738a5036d2717017ec340b4ac796be3583300b01129859cfc6599009f63e"
+  },
+  {
+    "original_path": "restarts/resume1880_after_reboot_20261207/queue_retry.log",
+    "gzip_path": "logs/restarts/resume1880_after_reboot_20261207/queue_retry.log.gz",
+    "uncompressed_bytes": 256,
+    "uncompressed_sha256": "d5346df39af6a85fde9102ae3c62335d522ce38ff3208721a12ac0f830cb187e"
+  },
+  {
+    "original_path": "schedule_changes/lr_hold_after_1000_20261116/backup/train.log",
+    "gzip_path": "logs/schedule_changes/lr_hold_after_1000_20261116/backup/train.log.gz",
+    "uncompressed_bytes": 2254238,
+    "uncompressed_sha256": "6bd3993bbb71b1b71c4a66046de39dca318695b91418aa51af6be784834d388c"
+  },
+  {
+    "original_path": "schedule_changes/lr_hold_after_1000_20261116/install_resume.log",
+    "gzip_path": "logs/schedule_changes/lr_hold_after_1000_20261116/install_resume.log.gz",
+    "uncompressed_bytes": 137,
+    "uncompressed_sha256": "a8d1a530552b858277e12766c34129b39b8c2e96e2992924e1ba5a174e71208d"
+  },
+  {
+    "original_path": "train.log",
+    "gzip_path": "logs/train.log.gz",
+    "uncompressed_bytes": 6113423,
+    "uncompressed_sha256": "68b7f3502a65f5615e918d2d88d778113d69744146f7f1f84f879b323c5d6c7b"
+  }
+]

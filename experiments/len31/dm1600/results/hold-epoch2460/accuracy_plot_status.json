@@ -1,0 +1,14 @@
+{
+  "updated_at": "2026-12-17T08:46:07.526648+08:00",
+  "epoch": 2463,
+  "latest_test_epoch": 2460,
+  "overall_test_accuracy": 0.4961333333333333,
+  "canonical_accuracy": 0.8966,
+  "noncanonical_accuracy": 0.2959,
+  "formula": "canonical / 3 + noncanonical * 2 / 3",
+  "raw_csv_sha256": "c5a922b6739101b1b64bd96a42ee588c439054ef7e4f6210df5835e62d148573",
+  "image_sha256": "ed92a7a26eda8a2ae87d1d5295d2b37bf3068a07dcde22ca723d95f03d98ce1e",
+  "image_name": "accuracy.png",
+  "test_points": 493,
+  "pid": 3095392
+}

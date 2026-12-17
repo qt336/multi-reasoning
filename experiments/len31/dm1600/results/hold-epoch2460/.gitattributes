@@ -1,0 +1,5 @@
+# Preserve original result bytes, including CSV CRLF, for hash verification.
+*.csv -text whitespace=cr-at-eol
+*.json -text whitespace=cr-at-eol
+# The archived plotting source retains its original final blank line.
+test_loss/loss_plot.py whitespace=-blank-at-eof

@@ -7,3 +7,4 @@ epoch,filename,bytes,sha256,download_url
 35,dm1600-epoch-000035.pt,742193914,837905da183b95aa9c6a31f05c678fb3ac0db95f46c7dba42e2c897d19c7502c,https://github.com/qt336/multi-reasoning/releases/download/len31-four-step-seed2031/dm1600-epoch-000035.pt
 355,dm1600-epoch-000355.pt,742193914,01d50bf9ae820df35e7ec431cb215618b98bdd70f02b042da09a3f5025c440ac,https://github.com/qt336/multi-reasoning/releases/download/len31-four-step-seed2031/dm1600-epoch-000355.pt
 1485,dm1600-epoch-001485.pt,742193978,26f1ebf06f55d4e69940abaf4173a22ea472317b92dd2be12cfad49638489cc7,https://github.com/qt336/multi-reasoning/releases/download/dm1600-len31-hold-epoch1485/dm1600-epoch-001485.pt
+2460,dm1600-epoch-002460.pt,742193978,f7a34b0fcdb7e4780a4d391d7222028b06fc9dddd2658b33ef911eb98f0a6a1f,https://github.com/qt336/multi-reasoning/releases/download/dm1600-len31-hold-epoch2460/dm1600-epoch-002460.pt

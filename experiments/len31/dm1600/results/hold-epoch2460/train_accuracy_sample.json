@@ -1,0 +1,7 @@
+{
+  "source": "/data/linpengxiao/chain_4step_3layer_dm1600_len31_resume355_4gpu_20261110/data",
+  "source_size": 6500000,
+  "sample_size": 10000,
+  "sample_seed": 2027,
+  "sampling": "fixed archived sample from original two-shard training"
+}

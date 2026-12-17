@@ -1,0 +1,26 @@
+{
+  "state": "stopped",
+  "stopped_at": "2026-12-17T08:46:50.811638+08:00",
+  "stopped_processes": [
+    3095293,
+    3095392,
+    3095393,
+    3095394,
+    3095395
+  ],
+  "last_completed_epoch": 2463,
+  "train_accuracy": 0.9978,
+  "backup_directory": "/data/linpengxiao/chain_4step_3layer_dm1600_len31_resume355_4gpu_20261110/paused_20261217_0845",
+  "checkpoint_epoch": 2460,
+  "checkpoint_path": "/data/linpengxiao/chain_4step_3layer_dm1600_len31_resume355_4gpu_20261110/paused_20261217_0845/checkpoint.pt",
+  "checkpoint_sha256": "f7a34b0fcdb7e4780a4d391d7222028b06fc9dddd2658b33ef911eb98f0a6a1f",
+  "checkpoint_bytes": 742193978,
+  "optimizer_state_count": 28,
+  "optimizer_steps": [
+    3997500
+  ],
+  "learning_rates": [
+    5.079334700599354e-05
+  ],
+  "checkpoint_verified_at": "2026-12-17T08:46:54.860219+08:00"
+}

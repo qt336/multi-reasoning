@@ -1,0 +1,55 @@
+{
+  "experiment": "dm1600_dff3200_len31_3layer_4step_seed2031_lr_hold_after_1000",
+  "state": "stopped",
+  "stopped_at": "2026-12-17T08:46:50.811638+08:00",
+  "checkpoint_epoch": 2460,
+  "last_completed_training_epoch": 2463,
+  "accuracy_history": {
+    "first_epoch": 0,
+    "last_epoch": 2463,
+    "rows": 2464,
+    "test_points": 493
+  },
+  "checkpoint": {
+    "filename": "dm1600-epoch-002460.pt",
+    "bytes": 742193978,
+    "sha256": "f7a34b0fcdb7e4780a4d391d7222028b06fc9dddd2658b33ef911eb98f0a6a1f",
+    "download_url": "https://github.com/qt336/multi-reasoning/releases/download/dm1600-len31-hold-epoch2460/dm1600-epoch-002460.pt",
+    "optimizer_state_count": 28,
+    "optimizer_steps": [
+      3997500
+    ],
+    "contains": [
+      "epoch",
+      "model",
+      "optimizer",
+      "config"
+    ]
+  },
+  "checkpoint_epoch_metrics": {
+    "train_accuracy": 0.9978,
+    "test_canonical_accuracy": 0.8966,
+    "test_noncanonical_accuracy": 0.2959,
+    "train_loss": 0.004946407451923077,
+    "learning_rate": 5.079334700599354e-05
+  },
+  "overall_test_formula": "canonical / 3 + noncanonical * 2 / 3",
+  "overall_test_accuracy": 0.4961333333333333,
+  "paired_50_50_test_accuracy_raw": 0.59625,
+  "last_training_epoch_metrics": {
+    "epoch": 2463,
+    "train_accuracy": 0.9978,
+    "train_loss": 0.0053645973557692305
+  },
+  "best_canonical": {
+    "epoch": 2410,
+    "accuracy": 0.9393
+  },
+  "continuous_test_loss": {
+    "first_epoch": 1755,
+    "last_epoch": 2200,
+    "points": 90,
+    "recorded_after_2200": false
+  },
+  "archive_note": "Existing results only. No 2463 weights or unmeasured test losses are inferred. Historical diagnostic epochs are recorded in their own metadata."
+}

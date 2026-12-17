@@ -1,6 +1,14 @@
 # dm=1600，dff=3200
 
-2026-11-26，固定学习率分支已停止，最后完整 checkpoint 为第 1485 轮。训练准确率 99.86%，canonical 92.36%，noncanonical 35.20%，按 1:2 加权的整体测试准确率 54.25%。[完整结果、曲线与注意力热图](results/hold-epoch1485/) · [下载 checkpoint](https://github.com/qt336/multi-reasoning/releases/download/dm1600-len31-hold-epoch1485/dm1600-epoch-001485.pt)
+**2026-12-17 最新归档**：训练已停止，完整 checkpoint 保存至 **第 2460 轮**，逐轮训练记录至 **第 2463 轮**。第 2460 轮固定训练样本准确率 **99.78%**、Canonical **89.66%**、Noncanonical **29.59%**，按 Can×1/3 + Noncan×2/3 加权的整体测试准确率 **49.6133%**。
+
+[最新完整结果、全程准确率与 loss](results/hold-epoch2460/) · [下载第 2460 轮 checkpoint](https://github.com/qt336/multi-reasoning/releases/download/dm1600-len31-hold-epoch2460/dm1600-epoch-002460.pt) · [全部现存日志、代码与诊断归档](https://github.com/qt336/multi-reasoning/releases/tag/dm1600-len31-hold-epoch2460)
+
+![截至第 2463 轮的完整准确率曲线](results/hold-epoch2460/accuracy_natural.png)
+
+Can/Noncan 连续测试 loss 已保存到第 2200 轮，之后未记录。第 2463 轮有训练结果但没有单独保存的权重。
+
+2026-11-26 历史归档：当时固定学习率分支停止于第 1485 轮，后已恢复训练。该轮训练准确率 99.86%，canonical 92.36%，noncanonical 35.20%，按 1:2 加权的整体测试准确率 54.25%。[历史结果、曲线与注意力热图](results/hold-epoch1485/) · [下载 checkpoint](https://github.com/qt336/multi-reasoning/releases/download/dm1600-len31-hold-epoch1485/dm1600-epoch-001485.pt)
 
 ## 初始训练阶段
 
